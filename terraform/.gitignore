@@ -1,0 +1,39 @@
+# Локальные каталоги .terraform
+**/.terraform/*
+
+# Файлы состояния Terraform
+*.tfstate
+*.tfstate.*
+
+# Файлы журналов сбоев
+crash.log
+crash.*.log
+
+# Файлы переменных, которые могут содержать секреты
+*.tfvars
+*.tfvars.json
+
+# Файлы переопределения
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Файл временной блокировки состояния
+.terraform.tfstate.lock.info
+
+# Чтобы включить отдельный файл переопределения, уберите # у следующей строки
+# !example_override.tf
+
+# Чтобы игнорировать файлы плана, уберите # у следующего шаблона
+# *tfplan*
+
+# Файлы конфигурации Terraform CLI
+.terraformrc
+terraform.rc
+
+# Необязательно: файлы графа Terraform
+# *.dot
+
+# Необязательно: файлы planout
+# planout
